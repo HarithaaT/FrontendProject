@@ -1,0 +1,143 @@
+/* Global Page Styles */
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffffff;
+  min-height: 100vh;
+  margin: 0;
+  padding-top: 80px;
+}
+
+/* Navbar */
+
+.navbar {
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+   
+/* Search Bar */
+
+#searchForm {
+  display: flex;
+  align-items: center;
+}
+
+#searchInput {
+  width: 280px;
+}
+
+/* Prevent tick mark and validation highlight in search bar */
+#searchInput:focus,
+#searchInput:valid {
+  border-color: #ced4da !important;
+  background-color: #fff !important;
+  box-shadow: none !important;
+}
+   
+/* Single Form Box Styling */
+
+.form-card {
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 40px;
+}
+   
+/* Form Input Field Styling */
+
+form .form-control {
+  border: 2px solid #ced4da;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  padding: 10px 14px;
+  font-size: 1rem;
+}
+
+/* Blue border when focused */
+form .form-control:focus {
+  border-color: #2196f3;
+  box-shadow: 0 0 8px rgba(33, 150, 243, 0.5);
+  background-color: #eef7ff;
+}
+
+
+/* Green border when valid */
+form .form-control:valid {
+  border-color: #43a047 !important;
+  background-color: #f6fff7;
+}
+   
+/* Search Results Card Layout */
+
+#searchResults {
+  margin-top: 30px;
+}
+
+.card {
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+  border-radius: 50%;
+  border: 3px solid #90caf9;
+}
+
+.card p {
+  margin: 4px 0;
+  font-size: 0.95rem;
+}
+   
+/* Utility Styles */
+
+.text-primary {
+  color: #1976d2 !important;
+}
+
+.text-danger {
+  color: #d32f2f !important;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.shadow-lg {
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2) !important;
+}
+
+
+#password {
+  border-right: none !important;
+} 
+
+#togglePassword {
+  border-left: none !important;
+  border-top-right-radius: 10px !important;
+  border-bottom-right-radius: 10px !important;
+}
+
+#togglePassword i {
+  font-size: 1.1rem;
+}
+/* Match toggle button border with password input */
+#togglePassword {
+  border-color: #ced4da !important;       /* same as input default */
+  color: #6c757d;                          /* subtle icon color */
+}
+
+#togglePassword:hover,
+#togglePassword:focus {
+  border-color: #2196f3 !important;        /* same as input focus blue */
+  background-color: #eef7ff;               /* light blue hover effect */
+  color: #2196f3;                          /* blue eye icon when active */
+}
+
+
